@@ -139,7 +139,7 @@ def run(models, episodes, out_dir, cache, workers=32, stage='both', limit_tasks=
                                             'max_tokens': 16000}
                                      for name in models if name == 'fable'},
                                   **{name: {'thinking': 'API default', 'maxOutputTokens': 64000}
-                                     for name in models if name == 'carbon'}},
+                                     for name in models if name in ('carbon', 'neon', 'hydrogen')}},
                 'episode_ids': list(episode_by_id)}
     config_path = out_dir / 'config.json'
     if config_path.exists():
@@ -193,9 +193,10 @@ def run(models, episodes, out_dir, cache, workers=32, stage='both', limit_tasks=
                 # Claude Fable 5.2 always thinks, and its thinking tokens count against max_tokens; the Opus
                 # limits (5000 / 2500) would cut the JSON answer off. Effort stays at the API default (high).
                 max_tokens = 16000
-            elif model == 'carbon':
+            elif model in ('carbon', 'neon', 'hydrogen'):
                 # Gemini 4 Carbon's thinking also counts against maxOutputTokens: a third of segmentation calls hit
                 # 5000 with 3 answer tokens, and 5 of 347 still hit 16000. Thinking level stays at the API default.
+                # Gemini 4 Neon and Hydrogen are the same model family, so they get the same limit.
                 max_tokens = 64000
             else:
                 max_tokens = 5000 if task.kind == 'segmentation' else 2500

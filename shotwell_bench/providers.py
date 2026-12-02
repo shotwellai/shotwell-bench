@@ -20,6 +20,8 @@ MODELS = {
     'luna': ('openai', 'gpt-6-luna'),
     'argon': ('vertex', 'gemini-4-argon'),
     'carbon': ('vertex', 'gemini-4-carbon'),
+    'neon': ('vertex', 'gemini-4-neon'),
+    'hydrogen': ('vertex', 'gemini-4-hydrogen'),
     'opus': ('anthropic', 'claude-opus-5-5'),
     'fable': ('anthropic', 'claude-fable-5-2'),
     'sonnet': ('anthropic', 'claude-sonnet-5-5'),
