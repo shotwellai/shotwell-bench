@@ -1,0 +1,1412 @@
+{
+  "benchmark": "Shotwell-Bench",
+  "fps": 8,
+  "episode_ids": [
+    "wgo-bench-homer_1",
+    "wgo-bench-homer_2",
+    "wgo-bench-homer_3",
+    "wgo-bench-homer_4",
+    "wgo-bench-homer_5",
+    "wgo-bench-homer_9",
+    "wgo-bench-homer_33",
+    "wgo-bench-homer_37",
+    "wgo-bench-homer_40",
+    "wgo-bench-homer_41",
+    "wgo-bench-homer_48"
+  ],
+  "models": {
+    "hydrogen": {
+      "model_id": "gemini-4-hydrogen",
+      "segmentation": {
+        "precision": 0.6524822695035462,
+        "recall": 0.773109243697479,
+        "f1": 0.7076923076923078,
+        "tp": 184,
+        "fp": 98,
+        "fn": 54,
+        "major_total": 201,
+        "major_hits": 147,
+        "optional_hits": 37,
+        "prediction_total": 282,
+        "by_episode": {
+          "wgo-bench-homer_1": {
+            "major_total": 21,
+            "major_hits": 14,
+            "missed_majors": 7,
+            "minor_total": 15,
+            "minor_hits": 6,
+            "unused_minors": 9,
+            "prediction_total": 27,
+            "matched_predictions": 20,
+            "extra_predictions": 7,
+            "total_penalty": 14,
+            "predicted_boundaries": [
+              {
+                "time": 5.12,
+                "description": "Screw on the lid of the pitcher with the left hand and steady the pitcher with the right hand."
+              },
+              {
+                "time": 8.0,
+                "description": "Screw on the lid of the pitcher with the right hand and steady the pitcher with the left hand."
+              },
+              {
+                "time": 11.0,
+                "description": "Pick up the pitcher with the right hand."
+              },
+              {
+                "time": 13.0,
+                "description": "Pull a glass with the left hand and hold the pitcher in the right hand."
+              },
+              {
+                "time": 20.38,
+                "description": "Pour water from the pitcher into the glass with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 21.88,
+                "description": "Place the pitcher on the table with the right hand."
+              },
+              {
+                "time": 26.25,
+                "description": "Screw on the pitcher lid with the right hand and steady the pitcher with the left hand."
+              },
+              {
+                "time": 27.75,
+                "description": "Pick up the pitcher with the right hand."
+              },
+              {
+                "time": 58.25,
+                "description": "Pour water from the pitcher into the wine glass with the right hand and steady the wine glass with the left hand."
+              },
+              {
+                "time": 61.12,
+                "description": "Pour water from the pitcher into the glass with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 62.75,
+                "description": "IDLE"
+              },
+              {
+                "time": 64.38,
+                "description": "Slide a glass right with the left hand and hold the pitcher in the right hand."
+              },
+              {
+                "time": 67.12,
+                "description": "Place the pitcher on the table with the right hand."
+              },
+              {
+                "time": 69.25,
+                "description": "Press the pitcher lid with the left hand and steady the pitcher with the right hand."
+              },
+              {
+                "time": 72.5,
+                "description": "IDLE"
+              },
+              {
+                "time": 74.12,
+                "description": "Pick up the pitcher with the right hand."
+              },
+              {
+                "time": 79.25,
+                "description": "Pour water from the pitcher into a glass with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 80.88,
+                "description": "Pick up a glass with the left hand and hold the pitcher in the right hand."
+              },
+              {
+                "time": 82.88,
+                "description": "Place the glass on the table with the left hand and hold the pitcher in the right hand."
+              },
+              {
+                "time": 134.0,
+                "description": "Pour water from the pitcher into the glass with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 137.25,
+                "description": "Pour water from the pitcher into the wine glass with the right hand and steady the wine glass with the left hand."
+              },
+              {
+                "time": 140.25,
+                "description": "Pour water from the pitcher into the glass with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 141.62,
+                "description": "Place the pitcher on the table with the right hand."
+              },
+              {
+                "time": 145.25,
+                "description": "Pull the glass with the right hand and slide the wine glass left with the left hand."
+              },
+              {
+                "time": 147.62,
+                "description": "IDLE"
+              },
+              {
+                "time": 152.25,
+                "description": "Slide the glass right with both hands."
+              },
+              {
+                "time": 157.12,
+                "description": "Slide the pitcher left with both hands."
+              }
+            ]
+          },
+          "wgo-bench-homer_2": {
+            "major_total": 36,
+            "major_hits": 21,
+            "missed_majors": 15,
+            "minor_total": 28,
+            "minor_hits": 8,
+            "unused_minors": 20,
+            "prediction_total": 59,
+            "matched_predictions": 29,
+            "extra_predictions": 30,
+            "total_penalty": 45,
+            "predicted_boundaries": [
+              {
+                "time": 2.88,
+                "description": "Squeeze the sponge with the right hand and turn on the faucet with the left hand."
+              },
+              {
+                "time": 6.5,
+                "description": "IDLE"
+              },
+              {
+                "time": 7.12,
+                "description": "Squeeze the sponge with the right hand."
+              },
+              {
+                "time": 11.25,
+                "description": "Press the soap dispenser with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 13.88,
+                "description": "Adjust the faucet with the left hand and squeeze the sponge with the right hand."
+              },
+              {
+                "time": 15.25,
+                "description": "Squeeze the sponge with both hands."
+              },
+              {
+                "time": 17.12,
+                "description": "Adjust the faucet with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 19.62,
+                "description": "Rub the sponge with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 20.5,
+                "description": "Slide the mug right with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 21.38,
+                "description": "Pick up a spoon with the left hand and scrub the mug with the sponge with the right hand."
+              },
+              {
+                "time": 25.38,
+                "description": "Scrub the spoon with the sponge with the right hand and hold the spoon in the left hand."
+              },
+              {
+                "time": 25.62,
+                "description": "Place the sponge in the sink with the right hand and hold the spoon in the left hand."
+              },
+              {
+                "time": 28.62,
+                "description": "Rub the spoon with the right hand and hold the spoon in the left hand."
+              },
+              {
+                "time": 29.62,
+                "description": "Scrub a glass with the sponge with the right hand and hold the spoon in the left hand."
+              },
+              {
+                "time": 31.0,
+                "description": "Place the spoon on the mat with the left hand and hold the mug in the right hand."
+              },
+              {
+                "time": 37.5,
+                "description": "Scrub the mug with the sponge with the right hand and steady the mug with the left hand."
+              },
+              {
+                "time": 37.88,
+                "description": "Place the sponge in the sink with the right hand and hold the mug in the left hand."
+              },
+              {
+                "time": 39.38,
+                "description": "Rub the mug with the right hand and steady the mug with the left hand."
+              },
+              {
+                "time": 43.9,
+                "description": "IDLE"
+              },
+              {
+                "time": 47.12,
+                "description": "Place the mug on the drying mat with both hands."
+              },
+              {
+                "time": 48.38,
+                "description": "Pick up the sponge with the right hand."
+              },
+              {
+                "time": 49.88,
+                "description": "Squeeze the sponge with both hands and slide a mug right with the left hand."
+              },
+              {
+                "time": 51.0,
+                "description": "IDLE"
+              },
+              {
+                "time": 51.5,
+                "description": "Pick up the mug with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 55.75,
+                "description": "Scrub the mug with the sponge with the right hand and hold the mug in the left hand."
+              },
+              {
+                "time": 57.12,
+                "description": "Rub the mug with the right hand and hold the mug in the left hand."
+              },
+              {
+                "time": 58.62,
+                "description": "Rub the mug with the left hand and hold the mug in the right hand."
+              },
+              {
+                "time": 59.62,
+                "description": "Rub the mug with the right hand and hold the mug in the left hand."
+              },
+              {
+                "time": 62.38,
+                "description": "Place the cup on the mat with the left hand."
+              },
+              {
+                "time": 65.12,
+                "description": "Squeeze the sponge with the right hand and pick up the glass with the left hand and pick up the sponge with the right hand."
+              },
+              {
+                "time": 69.5,
+                "description": "Rub the glass with the sponge with the right hand and hold the glass in the left hand."
+              },
+              {
+                "time": 69.88,
+                "description": "Place the sponge in the sink with the right hand and hold the glass in the left hand."
+              },
+              {
+                "time": 76.88,
+                "description": "Rub the glass with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 78.62,
+                "description": "IDLE"
+              },
+              {
+                "time": 80.62,
+                "description": "Scrub the glass with the sponge with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 82.5,
+                "description": "Place the glass on a bowl on the mat with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 84.25,
+                "description": "Scrub a bowl with the sponge with the right hand."
+              },
+              {
+                "time": 85.38,
+                "description": "Squeeze the sponge with both hands."
+              },
+              {
+                "time": 88.75,
+                "description": "Scrub a bowl with the sponge with the right hand and steady the bowl with the left hand."
+              },
+              {
+                "time": 89.62,
+                "description": "Scrub the plate with the sponge with the right hand and steady the plate with the left hand."
+              },
+              {
+                "time": 97.75,
+                "description": "Scrub the plate with the sponge with the right hand and steady the plate with the left hand."
+              },
+              {
+                "time": 99.12,
+                "description": "Place the plate on the bowl on the towel with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 101.5,
+                "description": "Pick a bowl with both hands and hold the sponge in the right hand."
+              },
+              {
+                "time": 108.62,
+                "description": "Scrub the bowl with the sponge with the right hand and steady the bowl with the left hand."
+              },
+              {
+                "time": 110.12,
+                "description": "IDLE"
+              },
+              {
+                "time": 114.0,
+                "description": "Scrub the bowl with the sponge with the right hand and steady the bowl with the left hand."
+              },
+              {
+                "time": 115.88,
+                "description": "Place the bowl on the drying mat with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 117.12,
+                "description": "Squeeze the sponge with both hands."
+              },
+              {
+                "time": 118.5,
+                "description": "Rub the drain with the left hand and place the sponge in the sink with the right hand and pick up the sponge with the right hand."
+              },
+              {
+                "time": 119.25,
+                "description": "Rub the sink with the sponge with the right hand and slide the spoon right with the left hand."
+              },
+              {
+                "time": 122.62,
+                "description": "Rub the sink drain with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 123.38,
+                "description": "Pick up the ladle with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 133.38,
+                "description": "Scrub the spoon with the sponge with the right hand and hold the spoon in the left hand."
+              },
+              {
+                "time": 140.62,
+                "description": "Wipe the sink with the sponge with the right hand."
+              },
+              {
+                "time": 143.75,
+                "description": "Squeeze the sponge with both hands."
+              },
+              {
+                "time": 145.12,
+                "description": "Squeeze the sponge with the right hand."
+              },
+              {
+                "time": 146.5,
+                "description": "Place the sponge in the basket with the right hand."
+              },
+              {
+                "time": 150.12,
+                "description": "IDLE"
+              },
+              {
+                "time": 151.38,
+                "description": "Turn off the faucet with the right hand."
+              }
+            ]
+          },
+          "wgo-bench-homer_3": {
+            "major_total": 10,
+            "major_hits": 5,
+            "missed_majors": 5,
+            "minor_total": 2,
+            "minor_hits": 2,
+            "unused_minors": 0,
+            "prediction_total": 9,
+            "matched_predictions": 7,
+            "extra_predictions": 2,
+            "total_penalty": 7,
+            "predicted_boundaries": [
+              {
+                "time": 2.5,
+                "description": "IDLE"
+              },
+              {
+                "time": 2.75,
+                "description": "Pick up the bag with the left hand."
+              },
+              {
+                "time": 4.0,
+                "description": "Open the bag with both hands."
+              },
+              {
+                "time": 8.5,
+                "description": "Pour the powder into the pan with the left hand."
+              },
+              {
+                "time": 11.62,
+                "description": "Pick up the cup with the left hand."
+              },
+              {
+                "time": 17.25,
+                "description": "Pour water from the cup into the pan with the left hand."
+              },
+              {
+                "time": 18.62,
+                "description": "Place the cup on the counter with the left hand."
+              },
+              {
+                "time": 19.5,
+                "description": "Pick up the spoon with the left hand."
+              },
+              {
+                "time": 133.0,
+                "description": "Stir the liquid with the spoon with the left hand and steady the pan with the right hand."
+              }
+            ]
+          },
+          "wgo-bench-homer_4": {
+            "major_total": 14,
+            "major_hits": 11,
+            "missed_majors": 3,
+            "minor_total": 8,
+            "minor_hits": 5,
+            "unused_minors": 3,
+            "prediction_total": 28,
+            "matched_predictions": 16,
+            "extra_predictions": 12,
+            "total_penalty": 15,
+            "predicted_boundaries": [
+              {
+                "time": 5.0,
+                "description": "Wipe the table with the cloth with the right hand."
+              },
+              {
+                "time": 5.5,
+                "description": "Flip the cloth with both hands."
+              },
+              {
+                "time": 14.75,
+                "description": "Wipe the nightstand with the cloth with the right hand."
+              },
+              {
+                "time": 15.25,
+                "description": "Transfer the cloth from the right hand to the left hand."
+              },
+              {
+                "time": 22.75,
+                "description": "Wipe the nightstand with the cloth with the left hand."
+              },
+              {
+                "time": 25.0,
+                "description": "Open a drawer with the right hand and hold the cloth in the left hand."
+              },
+              {
+                "time": 27.38,
+                "description": "Transfer the cloth from the left hand to the right hand."
+              },
+              {
+                "time": 44.75,
+                "description": "Wipe the drawer with the cloth with the right hand and steady the drawer with the left hand."
+              },
+              {
+                "time": 45.88,
+                "description": "Close the drawer with the left hand and hold the cloth in the right hand."
+              },
+              {
+                "time": 51.12,
+                "description": "Wipe the table with the cloth with the right hand."
+              },
+              {
+                "time": 52.62,
+                "description": "Wipe the table with the cloth with both hands."
+              },
+              {
+                "time": 53.62,
+                "description": "Wipe the table with the cloth with the right hand."
+              },
+              {
+                "time": 58.25,
+                "description": "Unfold the cloth with both hands."
+              },
+              {
+                "time": 59.75,
+                "description": "Fold the cloth with both hands."
+              },
+              {
+                "time": 61.65,
+                "description": "Wipe the nightstand with the cloth with the right hand."
+              },
+              {
+                "time": 62.9,
+                "description": "Fold the cloth with both hands."
+              },
+              {
+                "time": 74.5,
+                "description": "Wipe the nightstand with the cloth with the right hand."
+              },
+              {
+                "time": 76.0,
+                "description": "Fold the cloth with both hands."
+              },
+              {
+                "time": 78.75,
+                "description": "Wipe the nightstand with the cloth with the right hand."
+              },
+              {
+                "time": 80.75,
+                "description": "Fold the cloth with both hands."
+              },
+              {
+                "time": 86.62,
+                "description": "IDLE"
+              },
+              {
+                "time": 87.88,
+                "description": "Flip the cloth with the right hand."
+              },
+              {
+                "time": 96.0,
+                "description": "Wipe the table with the cloth with the right hand."
+              },
+              {
+                "time": 97.0,
+                "description": "Pick up the cloth with both hands."
+              },
+              {
+                "time": 97.38,
+                "description": "Place the cloth on the table with both hands."
+              },
+              {
+                "time": 98.75,
+                "description": "Wipe the table with the cloth with both hands."
+              },
+              {
+                "time": 106.38,
+                "description": "Wipe the table with the cloth with both hands."
+              },
+              {
+                "time": 126.4,
+                "description": "Wipe the table with the cloth with the right hand."
+              }
+            ]
+          },
+          "wgo-bench-homer_5": {
+            "major_total": 10,
+            "major_hits": 8,
+            "missed_majors": 2,
+            "minor_total": 8,
+            "minor_hits": 2,
+            "unused_minors": 6,
+            "prediction_total": 15,
+            "matched_predictions": 10,
+            "extra_predictions": 5,
+            "total_penalty": 7,
+            "predicted_boundaries": [
+              {
+                "time": 4.5,
+                "description": "Wipe the shelf with the cloth with the right hand."
+              },
+              {
+                "time": 4.88,
+                "description": "Fold the cloth with both hands."
+              },
+              {
+                "time": 12.38,
+                "description": "Wipe the shelf with the cloth with the right hand."
+              },
+              {
+                "time": 14.25,
+                "description": "Wipe the shelf with the cloth with the right hand."
+              },
+              {
+                "time": 20.0,
+                "description": "Wipe the magazine with the cloth with the right hand and steady the magazine with the left hand."
+              },
+              {
+                "time": 20.125,
+                "description": "Wipe the book with the cloth with the right hand and steady the book with the left hand."
+              },
+              {
+                "time": 28.75,
+                "description": "Wipe a shelf with the cloth with the right hand."
+              },
+              {
+                "time": 38.625,
+                "description": "Wipe the shelf with the cloth with the right hand."
+              },
+              {
+                "time": 44.5,
+                "description": "Wipe the shelf with the cloth with the right hand."
+              },
+              {
+                "time": 45.12,
+                "description": "Fold the cloth with both hands."
+              },
+              {
+                "time": 68.25,
+                "description": "Wipe a shelf with the cloth with the right hand."
+              },
+              {
+                "time": 74.0,
+                "description": "Wipe a shelf with the cloth with the right hand."
+              },
+              {
+                "time": 91.12,
+                "description": "Wipe a shelf with the cloth with the right hand."
+              },
+              {
+                "time": 107.38,
+                "description": "Wipe the shelf with the cloth with the right hand."
+              },
+              {
+                "time": 108.38,
+                "description": "Fold the cloth with both hands."
+              }
+            ]
+          },
+          "wgo-bench-homer_9": {
+            "major_total": 18,
+            "major_hits": 15,
+            "missed_majors": 3,
+            "minor_total": 5,
+            "minor_hits": 0,
+            "unused_minors": 5,
+            "prediction_total": 34,
+            "matched_predictions": 15,
+            "extra_predictions": 19,
+            "total_penalty": 22,
+            "predicted_boundaries": [
+              {
+                "time": 2.55,
+                "description": "IDLE"
+              },
+              {
+                "time": 3.38,
+                "description": "Pick up the strainer with both hands."
+              },
+              {
+                "time": 3.75,
+                "description": "Pick up the sponge with the right hand and hold the strainer in the left hand."
+              },
+              {
+                "time": 4.68,
+                "description": "Scrub the strainer with the sponge with the right hand and hold the strainer in the left hand."
+              },
+              {
+                "time": 5.62,
+                "description": "Open the tap with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 7.5,
+                "description": "Squeeze the sponge with both hands."
+              },
+              {
+                "time": 9.12,
+                "description": "Squeeze the sponge with both hands."
+              },
+              {
+                "time": 10.25,
+                "description": "Turn off the tap with the left hand and hold the glass and the sponge in the right hand."
+              },
+              {
+                "time": 65.12,
+                "description": "Scrub the glass with the sponge with the right hand and hold the glass in the left hand."
+              },
+              {
+                "time": 66.25,
+                "description": "Place the glass in the sink with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 67.12,
+                "description": "Pick up the glass with the left hand and hold the sponge in the right hand."
+              },
+              {
+                "time": 72.62,
+                "description": "Scrub the glass with the sponge with the left hand and steady the glass with the right hand."
+              },
+              {
+                "time": 74.0,
+                "description": "Transfer the sponge from the left hand to the right hand and pull the sponge out of the glass with the right hand and steady the glass with the left hand."
+              },
+              {
+                "time": 104.0,
+                "description": "Scrub the glass with the sponge with the right hand and hold the glass in the left hand."
+              },
+              {
+                "time": 105.5,
+                "description": "Place the glass in the sink with the left hand and place the sponge in the sink with the right hand."
+              },
+              {
+                "time": 107.25,
+                "description": "Turn on the faucet with both hands."
+              },
+              {
+                "time": 108.0,
+                "description": "Pick up the sponge with the left hand."
+              },
+              {
+                "time": 108.75,
+                "description": "Squeeze the sponge with the left hand and pick up a glass with both hands."
+              },
+              {
+                "time": 111.0,
+                "description": "IDLE"
+              },
+              {
+                "time": 113.38,
+                "description": "Rub the glass with both hands."
+              },
+              {
+                "time": 115.38,
+                "description": "IDLE"
+              },
+              {
+                "time": 122.62,
+                "description": "IDLE"
+              },
+              {
+                "time": 128.88,
+                "description": "Rub the glass with the right hand and hold the glass in the left hand."
+              },
+              {
+                "time": 131.0,
+                "description": "IDLE"
+              },
+              {
+                "time": 132.88,
+                "description": "Place the glass on the counter with both hands."
+              },
+              {
+                "time": 133.5,
+                "description": "Pick up the sponge with the right hand."
+              },
+              {
+                "time": 134.95,
+                "description": "Squeeze the sponge with both hands."
+              },
+              {
+                "time": 139.25,
+                "description": "Rub the glass with the right hand and hold the glass with the left hand."
+              },
+              {
+                "time": 141.25,
+                "description": "Rub the glass with both hands."
+              },
+              {
+                "time": 148.5,
+                "description": "IDLE"
+              },
+              {
+                "time": 149.62,
+                "description": "Rub the glass with the left hand and steady the glass with the right hand."
+              },
+              {
+                "time": 159.88,
+                "description": "Rub the glass with both hands."
+              },
+              {
+                "time": 162.5,
+                "description": "Close the faucet with the left hand and hold the glass in the right hand."
+              },
+              {
+                "time": 166.5,
+                "description": "Place the glass on the counter with both hands."
+              }
+            ]
+          },
+          "wgo-bench-homer_33": {
+            "major_total": 26,
+            "major_hits": 21,
+            "missed_majors": 5,
+            "minor_total": 2,
+            "minor_hits": 0,
+            "unused_minors": 2,
+            "prediction_total": 25,
+            "matched_predictions": 21,
+            "extra_predictions": 4,
+            "total_penalty": 9,
+            "predicted_boundaries": [
+              {
+                "time": 3.5,
+                "description": "Pick up the knife with the right hand."
+              },
+              {
+                "time": 5.62,
+                "description": "Pick up the onion with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 11.25,
+                "description": "Cut the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 12.12,
+                "description": "Place the onion piece on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 13.38,
+                "description": "Flip the onion with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 16.75,
+                "description": "Cut the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 17.75,
+                "description": "Place the onion piece on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 20.25,
+                "description": "Peel the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 21.12,
+                "description": "Place the onion peel on the pile of onion peels on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 22.75,
+                "description": "Peel the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 23.38,
+                "description": "Place the onion peel on the pile of onion peels on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 25.12,
+                "description": "Peel the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 25.75,
+                "description": "Place the onion peel on the pile of onion peels on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 28.75,
+                "description": "Peel the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 29.88,
+                "description": "Place the onion peel on the pile of onion peels on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 33.0,
+                "description": "Peel the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 33.5,
+                "description": "Place the onion peel on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 38.9,
+                "description": "Peel the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 39.4,
+                "description": "Place the onion peel on the counter with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 41.12,
+                "description": "Peel the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 42.25,
+                "description": "Flip the onion with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 47.0,
+                "description": "Cut the onion with the knife with the right hand and hold the onion in the left hand."
+              },
+              {
+                "time": 48.75,
+                "description": "Place the onion halves on the cutting board with both hands and hold the knife in the right hand."
+              },
+              {
+                "time": 64.0,
+                "description": "Cut the onion with the knife with the right hand and steady the onion with the left hand."
+              },
+              {
+                "time": 64.5,
+                "description": "Rotate the onion with the left hand and hold the knife in the right hand."
+              }
+            ]
+          },
+          "wgo-bench-homer_37": {
+            "major_total": 15,
+            "major_hits": 8,
+            "missed_majors": 7,
+            "minor_total": 15,
+            "minor_hits": 7,
+            "unused_minors": 8,
+            "prediction_total": 18,
+            "matched_predictions": 15,
+            "extra_predictions": 3,
+            "total_penalty": 10,
+            "predicted_boundaries": [
+              {
+                "time": 15.0,
+                "description": "Slice a tomato piece with the knife with the right hand and steady the tomato piece with the left hand."
+              },
+              {
+                "time": 15.5,
+                "description": "Slide a tomato piece left with the knife with the right hand."
+              },
+              {
+                "time": 24.0,
+                "description": "Chop the tomato with the knife with the right hand and steady the tomato with the left hand."
+              },
+              {
+                "time": 24.88,
+                "description": "Pick up a tomato with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 25.38,
+                "description": "Place the tomato on the cutting board with the left hand and slide the tomato pieces right with the knife with the right hand."
+              },
+              {
+                "time": 32.25,
+                "description": "Cut a tomato with the knife with the right hand and steady a tomato with the left hand."
+              },
+              {
+                "time": 32.62,
+                "description": "Rotate a tomato with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 46.25,
+                "description": "Chop the tomato with the knife with the right hand and steady the tomato with the left hand."
+              },
+              {
+                "time": 47.5,
+                "description": "Pick up a tomato piece with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 48.62,
+                "description": "Place the tomato piece on the cutting board with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 52.12,
+                "description": "Cut tomato pieces with the knife with the right hand and steady the tomato pieces with the left hand."
+              },
+              {
+                "time": 52.62,
+                "description": "Pick up tomato pieces with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 52.88,
+                "description": "Place the tomato pieces on the cutting board with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 62.12,
+                "description": "Chop the tomatoes with the knife with the right hand and steady the tomatoes with the left hand."
+              },
+              {
+                "time": 63.25,
+                "description": "Pick up the tomato with the right hand and transfer the tomato from the right hand to the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 63.88,
+                "description": "Turn right and place the tomato in the bowl with the left hand and hold the knife in the right hand."
+              },
+              {
+                "time": 65.12,
+                "description": "Place the knife on the cutting board with the right hand."
+              },
+              {
+                "time": 65.75,
+                "description": "Pick up a tomato piece with the right hand."
+              }
+            ]
+          },
+          "wgo-bench-homer_40": {
+            "major_total": 10,
+            "major_hits": 8,
+            "missed_majors": 2,
+            "minor_total": 5,
+            "minor_hits": 4,
+            "unused_minors": 1,
+            "prediction_total": 15,
+            "matched_predictions": 12,
+            "extra_predictions": 3,
+            "total_penalty": 5,
+            "predicted_boundaries": [
+              {
+                "time": 0.75,
+                "description": "Pick up the spray bottle with the right hand and hold the paper towel in the left hand."
+              },
+              {
+                "time": 3.0,
+                "description": "Spray the table with the spray bottle with the right hand and hold the paper towel in the left hand."
+              },
+              {
+                "time": 8.88,
+                "description": "Wipe the table with the paper towel with the left hand and hold the spray bottle in the right hand."
+              },
+              {
+                "time": 9.75,
+                "description": "Flip the paper towel with the left hand and hold the spray bottle in the right hand."
+              },
+              {
+                "time": 22.25,
+                "description": "Wipe the table with the cloth with the left hand and hold the spray bottle in the right hand."
+              },
+              {
+                "time": 23.0,
+                "description": "Spray the table with the spray bottle with the right hand and hold the cloth in the left hand."
+              },
+              {
+                "time": 28.0,
+                "description": "Wipe the table with the cloth with the left hand and hold the spray bottle in the right hand."
+              },
+              {
+                "time": 28.75,
+                "description": "Place the spray bottle on the table with the right hand."
+              },
+              {
+                "time": 31.5,
+                "description": "Pick up the spray bottle with the left hand and pick up the cloth with the right hand."
+              },
+              {
+                "time": 32.75,
+                "description": "Spray the table with the spray bottle with the left hand and hold the cloth in the right hand."
+              },
+              {
+                "time": 34.0,
+                "description": "Wipe the table with the cloth with the right hand and hold the spray bottle in the left hand."
+              },
+              {
+                "time": 34.75,
+                "description": "Unfold the cloth with the right hand and hold the spray bottle in the left hand."
+              },
+              {
+                "time": 55.88,
+                "description": "Wipe the table with the cloth with the right hand and hold the spray bottle in the left hand."
+              },
+              {
+                "time": 56.88,
+                "description": "Place the spray bottle on the table with the left hand."
+              },
+              {
+                "time": 59.25,
+                "description": "Wipe the table with the cloth with the right hand."
+              }
+            ]
+          },
+          "wgo-bench-homer_41": {
+            "major_total": 15,
+            "major_hits": 12,
+            "missed_majors": 3,
+            "minor_total": 5,
+            "minor_hits": 2,
+            "unused_minors": 3,
+            "prediction_total": 22,
+            "matched_predictions": 14,
+            "extra_predictions": 8,
+            "total_penalty": 11,
+            "predicted_boundaries": [
+              {
+                "time": 4.125,
+                "description": "IDLE"
+              },
+              {
+                "time": 5.5,
+                "description": "Turn toward the counter."
+              },
+              {
+                "time": 7.5,
+                "description": "IDLE"
+              },
+              {
+                "time": 8.25,
+                "description": "Pick up a bottle with both hands."
+              },
+              {
+                "time": 12.25,
+                "description": "Walk to the stove and carry the bottle in both hands."
+              },
+              {
+                "time": 15.0,
+                "description": "Place the bottle on the stove with both hands."
+              },
+              {
+                "time": 17.25,
+                "description": "Walk to the counter."
+              },
+              {
+                "time": 19.38,
+                "description": "Pick up a bottle with both hands."
+              },
+              {
+                "time": 24.0,
+                "description": "Walk to the stove and carry the bottle in both hands."
+              },
+              {
+                "time": 25.38,
+                "description": "Place the bottle on the stove with both hands."
+              },
+              {
+                "time": 28.75,
+                "description": "Walk to the counter."
+              },
+              {
+                "time": 29.5,
+                "description": "Pick up the bottle with the left hand."
+              },
+              {
+                "time": 33.12,
+                "description": "IDLE"
+              },
+              {
+                "time": 33.5,
+                "description": "Pick up the bottle with both hands."
+              },
+              {
+                "time": 41.75,
+                "description": "Walk to the stove and carry the bottle in both hands."
+              },
+              {
+                "time": 43.75,
+                "description": "Place the bottle on the stove with both hands."
+              },
+              {
+                "time": 45.5,
+                "description": "Slide a bottle right with the right hand and slide a bottle left with the left hand."
+              },
+              {
+                "time": 46.38,
+                "description": "Pull a bottle with the right hand."
+              },
+              {
+                "time": 48.12,
+                "description": "IDLE"
+              },
+              {
+                "time": 49.38,
+                "description": "Push a bottle with the right hand and push a bottle with the left hand."
+              },
+              {
+                "time": 52.0,
+                "description": "IDLE"
+              },
+              {
+                "time": 53.75,
+                "description": "Screw on the cap of a bottle with both hands."
+              }
+            ]
+          },
+          "wgo-bench-homer_48": {
+            "major_total": 26,
+            "major_hits": 24,
+            "missed_majors": 2,
+            "minor_total": 4,
+            "minor_hits": 1,
+            "unused_minors": 3,
+            "prediction_total": 30,
+            "matched_predictions": 25,
+            "extra_predictions": 5,
+            "total_penalty": 7,
+            "predicted_boundaries": [
+              {
+                "time": 1.62,
+                "description": "IDLE"
+              },
+              {
+                "time": 2.5,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 4.62,
+                "description": "Place the container on the mat with both hands."
+              },
+              {
+                "time": 6.0,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 8.75,
+                "description": "Place the container on the container on the mat with both hands."
+              },
+              {
+                "time": 10.25,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 13.5,
+                "description": "Place the container on the stack of containers on the counter with both hands."
+              },
+              {
+                "time": 15.38,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 17.5,
+                "description": "Place the container on the counter with both hands."
+              },
+              {
+                "time": 19.5,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 21.75,
+                "description": "Place the plastic container on the plastic container on the counter with both hands."
+              },
+              {
+                "time": 23.5,
+                "description": "Pick up a plastic container with both hands."
+              },
+              {
+                "time": 27.25,
+                "description": "Place the plastic container on the stack of plastic containers on the counter with both hands."
+              },
+              {
+                "time": 28.75,
+                "description": "Pick up a plastic container with both hands."
+              },
+              {
+                "time": 33.0,
+                "description": "Place the container on the stack of containers on the counter with both hands."
+              },
+              {
+                "time": 34.75,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 37.88,
+                "description": "Place the container on the counter with both hands."
+              },
+              {
+                "time": 39.0,
+                "description": "Turn toward the sink."
+              },
+              {
+                "time": 40.12,
+                "description": "Pick up the stack of containers with both hands."
+              },
+              {
+                "time": 41.38,
+                "description": "Place the stack of containers on the counter with both hands."
+              },
+              {
+                "time": 42.0,
+                "description": "Pick up a container with the left hand and steady a container with the right hand."
+              },
+              {
+                "time": 42.62,
+                "description": "Place the container on the counter with the left hand and slide a container right with the right hand."
+              },
+              {
+                "time": 43.0,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 44.5,
+                "description": "Place the container on the counter with the left hand."
+              },
+              {
+                "time": 44.62,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 46.5,
+                "description": "Place the container on a container on the counter with both hands."
+              },
+              {
+                "time": 47.5,
+                "description": "Pick up a container with both hands."
+              },
+              {
+                "time": 49.75,
+                "description": "Place the container on the stack of containers on the counter with both hands."
+              },
+              {
+                "time": 51.62,
+                "description": "Pick up the jar with both hands."
+              },
+              {
+                "time": 54.0,
+                "description": "Place the jar on the stack of containers on the microwave with both hands."
+              }
+            ]
+          }
+        }
+      },
+      "description": {
+        "precision": 0.636094674556213,
+        "recall": 0.6615384615384615,
+        "f1": 0.6485671191553545,
+        "tp": 215,
+        "fp": 123,
+        "fn": 110,
+        "required_details": 325,
+        "valid_segments": 117,
+        "segment_total": 221,
+        "by_episode": {
+          "wgo-bench-homer_1": {
+            "required": 38,
+            "matched": 27,
+            "unsupported": 7,
+            "valid_segments": 14,
+            "segments": 22
+          },
+          "wgo-bench-homer_2": {
+            "required": 62,
+            "matched": 35,
+            "unsupported": 37,
+            "valid_segments": 14,
+            "segments": 42
+          },
+          "wgo-bench-homer_3": {
+            "required": 14,
+            "matched": 7,
+            "unsupported": 6,
+            "valid_segments": 6,
+            "segments": 12
+          },
+          "wgo-bench-homer_4": {
+            "required": 19,
+            "matched": 14,
+            "unsupported": 5,
+            "valid_segments": 12,
+            "segments": 17
+          },
+          "wgo-bench-homer_5": {
+            "required": 12,
+            "matched": 11,
+            "unsupported": 0,
+            "valid_segments": 10,
+            "segments": 11
+          },
+          "wgo-bench-homer_9": {
+            "required": 30,
+            "matched": 13,
+            "unsupported": 20,
+            "valid_segments": 5,
+            "segments": 19
+          },
+          "wgo-bench-homer_33": {
+            "required": 44,
+            "matched": 39,
+            "unsupported": 6,
+            "valid_segments": 20,
+            "segments": 27
+          },
+          "wgo-bench-homer_37": {
+            "required": 32,
+            "matched": 20,
+            "unsupported": 11,
+            "valid_segments": 7,
+            "segments": 16
+          },
+          "wgo-bench-homer_40": {
+            "required": 22,
+            "matched": 17,
+            "unsupported": 4,
+            "valid_segments": 6,
+            "segments": 11
+          },
+          "wgo-bench-homer_41": {
+            "required": 21,
+            "matched": 11,
+            "unsupported": 14,
+            "valid_segments": 6,
+            "segments": 17
+          },
+          "wgo-bench-homer_48": {
+            "required": 31,
+            "matched": 21,
+            "unsupported": 13,
+            "valid_segments": 17,
+            "segments": 27
+          }
+        },
+        "judge_model": "gpt-6-astra",
+        "judge_rubric_version": "core-action-v2"
+      },
+      "refused_tasks": 2,
+      "overall_f1": 0.4589859612484048
+    }
+  }
+}
