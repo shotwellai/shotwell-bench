@@ -16,6 +16,7 @@ MODELS = {
     'sol': ('openai', 'gpt-6.1-sol'),
     'astra62': ('openai', 'gpt-6.2-astra'),
     'sol62': ('openai', 'gpt-6.2-sol'),
+    'astra63': ('openai', 'gpt-6.3-astra'),
     'terra': ('openai', 'gpt-6.1-terra'),
     'luna': ('openai', 'gpt-6-luna'),
     'argon': ('vertex', 'gemini-4-argon'),
